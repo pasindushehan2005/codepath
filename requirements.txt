@@ -1,0 +1,5 @@
+# CodePath has zero external runtime dependencies.
+# Python's built-in tkinter, sqlite3, json, and pathlib do everything.
+#
+# Build-only dependency (only needed to create the .exe):
+#   pip install pyinstaller

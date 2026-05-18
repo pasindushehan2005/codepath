@@ -1,0 +1,596 @@
+{
+  "modules": [
+    {
+      "id": "M1",
+      "number": 1,
+      "title": "History & Context of Computing",
+      "topics": [
+        {"id": "1.1", "title": "Why computers exist — the human need to calculate"},
+        {"id": "1.2", "title": "Ancient computing (abacus, astrolabe)"},
+        {"id": "1.3", "title": "Charles Babbage and the Analytical Engine"},
+        {"id": "1.4", "title": "Ada Lovelace — the first programmer"},
+        {"id": "1.5", "title": "Alan Turing and the Turing Machine concept"},
+        {"id": "1.6", "title": "World War II and code-breaking (Enigma, Colossus)"},
+        {"id": "1.7", "title": "John von Neumann and the modern computer architecture"},
+        {"id": "1.8", "title": "Generations of computers (vacuum tubes → transistors → ICs → microprocessors)"},
+        {"id": "1.9", "title": "The personal computer revolution (Apple, IBM, Microsoft)"},
+        {"id": "1.10", "title": "The internet era and the mobile era"},
+        {"id": "1.11", "title": "The AI era (where we are now)"}
+      ]
+    },
+    {
+      "id": "M2",
+      "number": 2,
+      "title": "Math Foundations for CS",
+      "topics": [
+        {"id": "2.1", "title": "Why math matters in computing"},
+        {"id": "2.2", "title": "Number systems (decimal, binary, octal, hexadecimal)"},
+        {"id": "2.3", "title": "Converting between number systems"},
+        {"id": "2.4", "title": "Boolean algebra — the math of true/false"},
+        {"id": "2.5", "title": "Set theory basics"},
+        {"id": "2.6", "title": "Logic — propositions, truth tables"},
+        {"id": "2.7", "title": "Discrete mathematics intro"},
+        {"id": "2.8", "title": "Functions and relations"},
+        {"id": "2.9", "title": "Basic statistics (mean, median, mode, distributions)"},
+        {"id": "2.10", "title": "Basic probability"},
+        {"id": "2.11", "title": "Linear algebra basics (vectors, matrices)"},
+        {"id": "2.12", "title": "Modular arithmetic — needed for cryptography"}
+      ]
+    },
+    {
+      "id": "M3",
+      "number": 3,
+      "title": "The Physical Foundation — Electronics",
+      "topics": [
+        {"id": "3.1", "title": "Electricity basics — voltage, current, resistance"},
+        {"id": "3.2", "title": "Conductors, insulators, semiconductors"},
+        {"id": "3.3", "title": "Why silicon? — the magic of semiconductors"},
+        {"id": "3.4", "title": "Doping — adding boron and phosphorus"},
+        {"id": "3.5", "title": "Diodes — one-way electricity gates"},
+        {"id": "3.6", "title": "Transistors — the electronic switch"},
+        {"id": "3.7", "title": "How a transistor physically works (NPN, PNP, MOSFET)"},
+        {"id": "3.8", "title": "Capacitors and resistors — supporting cast"},
+        {"id": "3.9", "title": "Integrated circuits — millions of transistors on one chip"},
+        {"id": "3.10", "title": "How chips are manufactured (photolithography, wafers)"},
+        {"id": "3.11", "title": "Moore's Law — and why it's slowing down"}
+      ]
+    },
+    {
+      "id": "M4",
+      "number": 4,
+      "title": "From Switches to Logic",
+      "topics": [
+        {"id": "4.1", "title": "Binary as physical states (voltage high/low)"},
+        {"id": "4.2", "title": "Logic gates: AND, OR, NOT"},
+        {"id": "4.3", "title": "Compound gates: NAND, NOR, XOR, XNOR"},
+        {"id": "4.4", "title": "Building logic gates from transistors"},
+        {"id": "4.5", "title": "Truth tables and Boolean expressions"},
+        {"id": "4.6", "title": "Half adder and full adder — doing math with gates"},
+        {"id": "4.7", "title": "Multiplexers and demultiplexers"},
+        {"id": "4.8", "title": "Flip-flops — how computers remember a single bit"},
+        {"id": "4.9", "title": "Registers — groups of flip-flops"},
+        {"id": "4.10", "title": "Counters and timers"},
+        {"id": "4.11", "title": "Building blocks of every computer chip"}
+      ]
+    },
+    {
+      "id": "M5",
+      "number": 5,
+      "title": "Data Representation",
+      "topics": [
+        {"id": "5.1", "title": "Bits, bytes, and beyond (KB, MB, GB, TB)"},
+        {"id": "5.2", "title": "How positive integers are stored"},
+        {"id": "5.3", "title": "How negative integers are stored (two's complement)"},
+        {"id": "5.4", "title": "Floating point numbers (IEEE 754)"},
+        {"id": "5.5", "title": "How text is stored — ASCII"},
+        {"id": "5.6", "title": "How text is stored — Unicode and UTF-8"},
+        {"id": "5.7", "title": "How images are stored — pixels, RGB, color depth"},
+        {"id": "5.8", "title": "Image formats (BMP, JPEG, PNG, GIF, WebP)"},
+        {"id": "5.9", "title": "How sound is stored — sampling, bit depth"},
+        {"id": "5.10", "title": "Audio formats (WAV, MP3, FLAC)"},
+        {"id": "5.11", "title": "How video is stored — frames, codecs, compression"},
+        {"id": "5.12", "title": "Compression — lossy vs lossless"},
+        {"id": "5.13", "title": "Encoding vs encryption — they're different!"}
+      ]
+    },
+    {
+      "id": "M6",
+      "number": 6,
+      "title": "Computer Architecture",
+      "topics": [
+        {"id": "6.1", "title": "The von Neumann architecture"},
+        {"id": "6.2", "title": "CPU (Central Processing Unit) — anatomy"},
+        {"id": "6.3", "title": "ALU (Arithmetic Logic Unit)"},
+        {"id": "6.4", "title": "Control unit"},
+        {"id": "6.5", "title": "Registers and cache (L1, L2, L3)"},
+        {"id": "6.6", "title": "Clock speed and clock cycles"},
+        {"id": "6.7", "title": "CPU cores and threads"},
+        {"id": "6.8", "title": "RAM (Random Access Memory)"},
+        {"id": "6.9", "title": "ROM (Read-Only Memory)"},
+        {"id": "6.10", "title": "Storage — HDD, SSD, NVMe"},
+        {"id": "6.11", "title": "GPU (Graphics Processing Unit)"},
+        {"id": "6.12", "title": "Motherboard — the central hub"},
+        {"id": "6.13", "title": "PSU (Power Supply Unit)"},
+        {"id": "6.14", "title": "Cooling — air, liquid, thermal paste"},
+        {"id": "6.15", "title": "Buses — PCIe, SATA, USB, Thunderbolt"},
+        {"id": "6.16", "title": "BIOS/UEFI — the firmware"},
+        {"id": "6.17", "title": "Input/output devices"},
+        {"id": "6.18", "title": "Mobile vs desktop architecture (ARM vs x86)"}
+      ]
+    },
+    {
+      "id": "M7",
+      "number": 7,
+      "title": "How the CPU Works",
+      "topics": [
+        {"id": "7.1", "title": "Machine code — pure binary instructions"},
+        {"id": "7.2", "title": "The fetch-decode-execute cycle"},
+        {"id": "7.3", "title": "Assembly language — readable machine code"},
+        {"id": "7.4", "title": "Instruction sets (x86, ARM, RISC-V)"},
+        {"id": "7.5", "title": "CISC vs RISC"},
+        {"id": "7.6", "title": "Registers and memory addressing"},
+        {"id": "7.7", "title": "Pipelining"},
+        {"id": "7.8", "title": "Branch prediction"},
+        {"id": "7.9", "title": "Cache coherence"},
+        {"id": "7.10", "title": "Parallel execution and SIMD"},
+        {"id": "7.11", "title": "Multi-core and multi-threading"},
+        {"id": "7.12", "title": "Hyperthreading"}
+      ]
+    },
+    {
+      "id": "M8",
+      "number": 8,
+      "title": "Memory & Storage Deep Dive",
+      "topics": [
+        {"id": "8.1", "title": "The memory hierarchy explained"},
+        {"id": "8.2", "title": "Volatile vs non-volatile memory"},
+        {"id": "8.3", "title": "How RAM physically stores bits (DRAM, SRAM)"},
+        {"id": "8.4", "title": "How SSDs work (NAND flash cells)"},
+        {"id": "8.5", "title": "How HDDs work (magnetic platters, read/write heads)"},
+        {"id": "8.6", "title": "Memory addressing"},
+        {"id": "8.7", "title": "Virtual memory and paging"},
+        {"id": "8.8", "title": "File systems (FAT32, NTFS, exFAT, ext4, APFS, ZFS)"},
+        {"id": "8.9", "title": "How files are organized on disk"},
+        {"id": "8.10", "title": "Disk partitioning"},
+        {"id": "8.11", "title": "Backup strategies and RAID"}
+      ]
+    },
+    {
+      "id": "M9",
+      "number": 9,
+      "title": "Operating Systems",
+      "topics": [
+        {"id": "9.1", "title": "What is an OS and why do we need one?"},
+        {"id": "9.2", "title": "Kernel — the heart of the OS"},
+        {"id": "9.3", "title": "Kernel modes — user mode vs kernel mode"},
+        {"id": "9.4", "title": "Processes vs threads"},
+        {"id": "9.5", "title": "Process scheduling"},
+        {"id": "9.6", "title": "Memory management by the OS"},
+        {"id": "9.7", "title": "Inter-process communication (IPC)"},
+        {"id": "9.8", "title": "File systems and permissions"},
+        {"id": "9.9", "title": "Device drivers"},
+        {"id": "9.10", "title": "System calls"},
+        {"id": "9.11", "title": "The boot process — power on to desktop"},
+        {"id": "9.12", "title": "OS families: Windows NT, Unix, Linux, macOS, Android, iOS"},
+        {"id": "9.13", "title": "The command line / terminal"},
+        {"id": "9.14", "title": "Shell scripting basics"}
+      ]
+    },
+    {
+      "id": "M10",
+      "number": 10,
+      "title": "Theory of Computation",
+      "topics": [
+        {"id": "10.1", "title": "What is computation?"},
+        {"id": "10.2", "title": "Finite state machines"},
+        {"id": "10.3", "title": "Turing machines — the theoretical foundation"},
+        {"id": "10.4", "title": "The Church-Turing thesis"},
+        {"id": "10.5", "title": "What computers can and cannot solve"},
+        {"id": "10.6", "title": "The halting problem"},
+        {"id": "10.7", "title": "Computational complexity intro"},
+        {"id": "10.8", "title": "P vs NP — the biggest unsolved problem in CS"},
+        {"id": "10.9", "title": "Decidability and undecidability"}
+      ]
+    },
+    {
+      "id": "M11",
+      "number": 11,
+      "title": "Programming Fundamentals",
+      "topics": [
+        {"id": "11.1", "title": "What is a program?"},
+        {"id": "11.2", "title": "Low-level vs high-level languages"},
+        {"id": "11.3", "title": "Compiled vs interpreted languages"},
+        {"id": "11.4", "title": "Choosing your first language (Python recommended)"},
+        {"id": "11.5", "title": "Variables and data types"},
+        {"id": "11.6", "title": "Operators (arithmetic, logical, comparison)"},
+        {"id": "11.7", "title": "Input and output"},
+        {"id": "11.8", "title": "Control flow — if/else statements"},
+        {"id": "11.9", "title": "Loops — for, while"},
+        {"id": "11.10", "title": "Functions and parameters"},
+        {"id": "11.11", "title": "Scope — local vs global"},
+        {"id": "11.12", "title": "Error handling and exceptions"},
+        {"id": "11.13", "title": "Comments and documentation"},
+        {"id": "11.14", "title": "Code style and readability"}
+      ]
+    },
+    {
+      "id": "M12",
+      "number": 12,
+      "title": "Object-Oriented Programming (OOP)",
+      "topics": [
+        {"id": "12.1", "title": "Why OOP exists"},
+        {"id": "12.2", "title": "Classes and objects"},
+        {"id": "12.3", "title": "Attributes and methods"},
+        {"id": "12.4", "title": "Encapsulation, inheritance, polymorphism, abstraction"},
+        {"id": "12.5", "title": "Constructors and destructors"},
+        {"id": "12.6", "title": "Static vs instance members"},
+        {"id": "12.7", "title": "Interfaces and abstract classes"},
+        {"id": "12.8", "title": "Composition vs inheritance"},
+        {"id": "12.9", "title": "Design patterns (Singleton, Factory, Observer, etc.)"},
+        {"id": "12.10", "title": "SOLID principles"},
+        {"id": "12.11", "title": "When NOT to use OOP"}
+      ]
+    },
+    {
+      "id": "M13",
+      "number": 13,
+      "title": "Other Programming Paradigms",
+      "topics": [
+        {"id": "13.1", "title": "Procedural programming"},
+        {"id": "13.2", "title": "Functional programming (immutability, pure functions)"},
+        {"id": "13.3", "title": "Declarative vs imperative"},
+        {"id": "13.4", "title": "Event-driven programming"},
+        {"id": "13.5", "title": "Reactive programming"},
+        {"id": "13.6", "title": "Logic programming (Prolog overview)"},
+        {"id": "13.7", "title": "Why understanding multiple paradigms makes you better"}
+      ]
+    },
+    {
+      "id": "M14",
+      "number": 14,
+      "title": "Data Structures",
+      "topics": [
+        {"id": "14.1", "title": "Why data structures matter"},
+        {"id": "14.2", "title": "Arrays and lists"},
+        {"id": "14.3", "title": "Strings (and why they're special)"},
+        {"id": "14.4", "title": "Stacks (LIFO)"},
+        {"id": "14.5", "title": "Queues (FIFO)"},
+        {"id": "14.6", "title": "Linked lists (singly, doubly, circular)"},
+        {"id": "14.7", "title": "Hash tables / hash maps / dictionaries"},
+        {"id": "14.8", "title": "Trees (binary, BST, AVL, red-black)"},
+        {"id": "14.9", "title": "Heaps and priority queues"},
+        {"id": "14.10", "title": "Graphs (directed, undirected, weighted)"},
+        {"id": "14.11", "title": "Tries"},
+        {"id": "14.12", "title": "Choosing the right data structure"}
+      ]
+    },
+    {
+      "id": "M15",
+      "number": 15,
+      "title": "Algorithms",
+      "topics": [
+        {"id": "15.1", "title": "What is an algorithm?"},
+        {"id": "15.2", "title": "Pseudocode and flowcharts"},
+        {"id": "15.3", "title": "Time complexity and Big O notation"},
+        {"id": "15.4", "title": "Space complexity"},
+        {"id": "15.5", "title": "Searching: linear, binary"},
+        {"id": "15.6", "title": "Sorting: bubble, selection, insertion, merge, quick, heap"},
+        {"id": "15.7", "title": "Recursion and base cases"},
+        {"id": "15.8", "title": "Divide and conquer"},
+        {"id": "15.9", "title": "Dynamic programming"},
+        {"id": "15.10", "title": "Greedy algorithms"},
+        {"id": "15.11", "title": "Backtracking"},
+        {"id": "15.12", "title": "Graph algorithms (BFS, DFS, Dijkstra, A*)"},
+        {"id": "15.13", "title": "String algorithms"},
+        {"id": "15.14", "title": "Problem-solving patterns"}
+      ]
+    },
+    {
+      "id": "M16",
+      "number": 16,
+      "title": "Compilers & How Code Runs",
+      "topics": [
+        {"id": "16.1", "title": "The journey from source code to execution"},
+        {"id": "16.2", "title": "Lexical analysis (tokenizing)"},
+        {"id": "16.3", "title": "Syntax analysis (parsing, abstract syntax trees)"},
+        {"id": "16.4", "title": "Semantic analysis"},
+        {"id": "16.5", "title": "Intermediate representation"},
+        {"id": "16.6", "title": "Optimization"},
+        {"id": "16.7", "title": "Code generation"},
+        {"id": "16.8", "title": "Linking and loading"},
+        {"id": "16.9", "title": "Interpreters and how they differ"},
+        {"id": "16.10", "title": "Just-in-time (JIT) compilation"},
+        {"id": "16.11", "title": "Virtual machines (JVM, .NET CLR)"}
+      ]
+    },
+    {
+      "id": "M17",
+      "number": 17,
+      "title": "Concurrency & Parallelism",
+      "topics": [
+        {"id": "17.1", "title": "The difference between concurrency and parallelism"},
+        {"id": "17.2", "title": "Processes and threads (revisited)"},
+        {"id": "17.3", "title": "Race conditions"},
+        {"id": "17.4", "title": "Deadlocks and livelocks"},
+        {"id": "17.5", "title": "Synchronization — mutexes, semaphores, locks"},
+        {"id": "17.6", "title": "Atomic operations"},
+        {"id": "17.7", "title": "Async / await programming"},
+        {"id": "17.8", "title": "Event loops"},
+        {"id": "17.9", "title": "Parallel programming with multiple cores"},
+        {"id": "17.10", "title": "GPU computing"},
+        {"id": "17.11", "title": "Distributed computing basics"}
+      ]
+    },
+    {
+      "id": "M18",
+      "number": 18,
+      "title": "Databases",
+      "topics": [
+        {"id": "18.1", "title": "Why databases exist"},
+        {"id": "18.2", "title": "Flat files vs databases"},
+        {"id": "18.3", "title": "Relational databases — tables, rows, columns"},
+        {"id": "18.4", "title": "SQL — SELECT, INSERT, UPDATE, DELETE, JOIN"},
+        {"id": "18.5", "title": "Database design and normalization"},
+        {"id": "18.6", "title": "Primary keys, foreign keys, relationships"},
+        {"id": "18.7", "title": "Indexes — why queries are fast or slow"},
+        {"id": "18.8", "title": "Transactions and ACID properties"},
+        {"id": "18.9", "title": "Stored procedures and triggers"},
+        {"id": "18.10", "title": "NoSQL databases — document, key-value, column, graph"},
+        {"id": "18.11", "title": "When to use SQL vs NoSQL"},
+        {"id": "18.12", "title": "Common systems: MySQL, PostgreSQL, SQLite, MongoDB, Redis"},
+        {"id": "18.13", "title": "ORMs (Object-Relational Mappers)"}
+      ]
+    },
+    {
+      "id": "M19",
+      "number": 19,
+      "title": "Networks",
+      "topics": [
+        {"id": "19.1", "title": "What is a network?"},
+        {"id": "19.2", "title": "LAN, WAN, MAN, PAN"},
+        {"id": "19.3", "title": "The OSI model (7 layers)"},
+        {"id": "19.4", "title": "The TCP/IP model"},
+        {"id": "19.5", "title": "IP addresses (IPv4 vs IPv6)"},
+        {"id": "19.6", "title": "MAC addresses"},
+        {"id": "19.7", "title": "Subnets and CIDR"},
+        {"id": "19.8", "title": "Routers, switches, hubs"},
+        {"id": "19.9", "title": "Wi-Fi and Ethernet"},
+        {"id": "19.10", "title": "DNS — turning names into addresses"},
+        {"id": "19.11", "title": "TCP vs UDP"},
+        {"id": "19.12", "title": "HTTP and HTTPS"},
+        {"id": "19.13", "title": "Ports and protocols (FTP, SSH, SMTP, etc.)"},
+        {"id": "19.14", "title": "Firewalls and NAT"},
+        {"id": "19.15", "title": "VPNs and proxies"},
+        {"id": "19.16", "title": "How the physical internet works (cables, satellites, ISPs)"}
+      ]
+    },
+    {
+      "id": "M20",
+      "number": 20,
+      "title": "The Web",
+      "topics": [
+        {"id": "20.1", "title": "How browsers work internally"},
+        {"id": "20.2", "title": "HTML — structure"},
+        {"id": "20.3", "title": "CSS — presentation"},
+        {"id": "20.4", "title": "JavaScript — behavior"},
+        {"id": "20.5", "title": "The DOM (Document Object Model)"},
+        {"id": "20.6", "title": "Front-end vs back-end"},
+        {"id": "20.7", "title": "Servers, hosting, domains"},
+        {"id": "20.8", "title": "Web servers (Apache, Nginx)"},
+        {"id": "20.9", "title": "APIs — REST, GraphQL"},
+        {"id": "20.10", "title": "JSON and XML"},
+        {"id": "20.11", "title": "Cookies, sessions, local storage"},
+        {"id": "20.12", "title": "Authentication — passwords, tokens, OAuth"},
+        {"id": "20.13", "title": "Web frameworks (React, Vue, Django, Flask, etc.)"},
+        {"id": "20.14", "title": "Static vs dynamic sites"},
+        {"id": "20.15", "title": "Progressive web apps"},
+        {"id": "20.16", "title": "Responsive design"}
+      ]
+    },
+    {
+      "id": "M21",
+      "number": 21,
+      "title": "Security & Cryptography",
+      "topics": [
+        {"id": "21.1", "title": "Why security matters"},
+        {"id": "21.2", "title": "The CIA triad — confidentiality, integrity, availability"},
+        {"id": "21.3", "title": "Hashing (MD5, SHA-256) — and why we hash passwords"},
+        {"id": "21.4", "title": "Salting passwords"},
+        {"id": "21.5", "title": "Symmetric encryption (AES)"},
+        {"id": "21.6", "title": "Asymmetric encryption (RSA)"},
+        {"id": "21.7", "title": "Public/private keys"},
+        {"id": "21.8", "title": "Digital signatures"},
+        {"id": "21.9", "title": "SSL/TLS and HTTPS"},
+        {"id": "21.10", "title": "Certificate authorities"},
+        {"id": "21.11", "title": "Common attacks — phishing, SQL injection, XSS, CSRF, MITM"},
+        {"id": "21.12", "title": "Malware types — virus, trojan, ransomware, worm, spyware"},
+        {"id": "21.13", "title": "Social engineering"},
+        {"id": "21.14", "title": "Personal cybersecurity hygiene"},
+        {"id": "21.15", "title": "Ethical hacking and penetration testing intro"}
+      ]
+    },
+    {
+      "id": "M22",
+      "number": 22,
+      "title": "Software Engineering",
+      "topics": [
+        {"id": "22.1", "title": "Programming vs software engineering"},
+        {"id": "22.2", "title": "Software development life cycle (SDLC)"},
+        {"id": "22.3", "title": "Waterfall vs Agile vs Scrum vs Kanban"},
+        {"id": "22.4", "title": "Writing clean code"},
+        {"id": "22.5", "title": "Code reviews"},
+        {"id": "22.6", "title": "Refactoring"},
+        {"id": "22.7", "title": "Technical debt"},
+        {"id": "22.8", "title": "Documentation"},
+        {"id": "22.9", "title": "Testing — unit, integration, end-to-end"},
+        {"id": "22.10", "title": "Test-driven development (TDD)"},
+        {"id": "22.11", "title": "CI/CD (Continuous Integration/Deployment)"},
+        {"id": "22.12", "title": "Version control (Git, GitHub, GitLab)"},
+        {"id": "22.13", "title": "Working in teams"},
+        {"id": "22.14", "title": "Project management for developers"}
+      ]
+    },
+    {
+      "id": "M23",
+      "number": 23,
+      "title": "Computer Graphics",
+      "topics": [
+        {"id": "23.1", "title": "How pixels work"},
+        {"id": "23.2", "title": "The graphics pipeline"},
+        {"id": "23.3", "title": "2D graphics — rasterization"},
+        {"id": "23.4", "title": "3D graphics — vertices, polygons, meshes"},
+        {"id": "23.5", "title": "Shaders and GPU programming"},
+        {"id": "23.6", "title": "Lighting and shadows"},
+        {"id": "23.7", "title": "Textures and materials"},
+        {"id": "23.8", "title": "Game engines (Unity, Unreal, Godot)"},
+        {"id": "23.9", "title": "Animation basics"},
+        {"id": "23.10", "title": "VR and AR"}
+      ]
+    },
+    {
+      "id": "M24",
+      "number": 24,
+      "title": "Artificial Intelligence & Machine Learning",
+      "topics": [
+        {"id": "24.1", "title": "What is AI? — symbolic vs statistical"},
+        {"id": "24.2", "title": "History of AI (the AI winters and springs)"},
+        {"id": "24.3", "title": "Machine learning fundamentals"},
+        {"id": "24.4", "title": "Supervised vs unsupervised vs reinforcement learning"},
+        {"id": "24.5", "title": "Training data, features, labels"},
+        {"id": "24.6", "title": "Common algorithms (linear regression, decision trees, k-means)"},
+        {"id": "24.7", "title": "Neural networks — neurons, layers, weights"},
+        {"id": "24.8", "title": "Deep learning"},
+        {"id": "24.9", "title": "CNNs (image recognition)"},
+        {"id": "24.10", "title": "RNNs and LSTMs (sequences)"},
+        {"id": "24.11", "title": "Transformers and attention"},
+        {"id": "24.12", "title": "How LLMs (ChatGPT, Claude) actually work"},
+        {"id": "24.13", "title": "Training vs inference"},
+        {"id": "24.14", "title": "AI ethics, bias, and alignment"}
+      ]
+    },
+    {
+      "id": "M25",
+      "number": 25,
+      "title": "Cloud & Modern Infrastructure",
+      "topics": [
+        {"id": "25.1", "title": "What is 'the cloud'?"},
+        {"id": "25.2", "title": "IaaS, PaaS, SaaS"},
+        {"id": "25.3", "title": "Major providers — AWS, Google Cloud, Azure"},
+        {"id": "25.4", "title": "Virtualization"},
+        {"id": "25.5", "title": "Containers (Docker)"},
+        {"id": "25.6", "title": "Container orchestration (Kubernetes)"},
+        {"id": "25.7", "title": "Serverless computing"},
+        {"id": "25.8", "title": "Microservices vs monoliths"},
+        {"id": "25.9", "title": "Load balancing and scaling"},
+        {"id": "25.10", "title": "CDNs (Content Delivery Networks)"},
+        {"id": "25.11", "title": "DevOps culture"}
+      ]
+    },
+    {
+      "id": "M26",
+      "number": 26,
+      "title": "Specialized Computing",
+      "topics": [
+        {"id": "26.1", "title": "Embedded systems"},
+        {"id": "26.2", "title": "IoT (Internet of Things)"},
+        {"id": "26.3", "title": "Real-time systems"},
+        {"id": "26.4", "title": "Mobile development (Android, iOS)"},
+        {"id": "26.5", "title": "Game development"},
+        {"id": "26.6", "title": "Robotics and control systems"},
+        {"id": "26.7", "title": "Quantum computing — qubits and superposition"},
+        {"id": "26.8", "title": "Edge computing"},
+        {"id": "26.9", "title": "Blockchain and distributed ledgers"}
+      ]
+    },
+    {
+      "id": "M27",
+      "number": 27,
+      "title": "Human-Computer Interaction (HCI)",
+      "topics": [
+        {"id": "27.1", "title": "What is HCI?"},
+        {"id": "27.2", "title": "UI vs UX"},
+        {"id": "27.3", "title": "Design principles (consistency, feedback, affordance)"},
+        {"id": "27.4", "title": "Accessibility (for blind, deaf, motor-impaired users)"},
+        {"id": "27.5", "title": "Color theory and typography for screens"},
+        {"id": "27.6", "title": "Wireframing and prototyping"},
+        {"id": "27.7", "title": "User testing"},
+        {"id": "27.8", "title": "Mobile UX patterns"}
+      ]
+    },
+    {
+      "id": "M28",
+      "number": 28,
+      "title": "Ethics, Society & Computing",
+      "topics": [
+        {"id": "28.1", "title": "The ethical responsibilities of developers"},
+        {"id": "28.2", "title": "Privacy in the digital age"},
+        {"id": "28.3", "title": "Surveillance — government and corporate"},
+        {"id": "28.4", "title": "Algorithmic bias"},
+        {"id": "28.5", "title": "The attention economy"},
+        {"id": "28.6", "title": "Open source vs proprietary software"},
+        {"id": "28.7", "title": "Software licensing (MIT, GPL, Apache, etc.)"},
+        {"id": "28.8", "title": "Environmental cost of computing"},
+        {"id": "28.9", "title": "AI ethics — bias, autonomy, replacement of jobs"},
+        {"id": "28.10", "title": "Digital rights and net neutrality"}
+      ]
+    },
+    {
+      "id": "M29",
+      "number": 29,
+      "title": "Career & Practical Skills",
+      "topics": [
+        {"id": "29.1", "title": "How to read documentation"},
+        {"id": "29.2", "title": "How to debug effectively"},
+        {"id": "29.3", "title": "How to ask good questions (Stack Overflow etiquette)"},
+        {"id": "29.4", "title": "Building a portfolio"},
+        {"id": "29.5", "title": "Contributing to open source"},
+        {"id": "29.6", "title": "The developer job market — roles explained"},
+        {"id": "29.7", "title": "Freelancing vs employment vs entrepreneurship"},
+        {"id": "29.8", "title": "Building a personal brand online"},
+        {"id": "29.9", "title": "Lifelong learning — staying current in tech"},
+        {"id": "29.10", "title": "Burnout and developer mental health"}
+      ]
+    },
+    {
+      "id": "M30",
+      "number": 30,
+      "title": "Putting It All Together — The Full Journey",
+      "topics": [
+        {"id": "30.1", "title": "What happens when you press a key"},
+        {"id": "30.2", "title": "What happens when you open a website"},
+        {"id": "30.3", "title": "What happens when you save a file"},
+        {"id": "30.4", "title": "What happens when you run a program"},
+        {"id": "30.5", "title": "The complete chain: electron → transistor → CPU → OS → app → human"},
+        {"id": "30.6", "title": "Capstone project ideas"},
+        {"id": "30.7", "title": "Where to go from here"}
+      ]
+    },
+    {
+      "id": "M31",
+      "number": 31,
+      "title": "Specialization Paths — Where to Go Next",
+      "topics": [
+        {"id": "31.1", "title": "Advanced Theory of Computing"},
+        {"id": "31.2", "title": "Advanced Operating Systems"},
+        {"id": "31.3", "title": "Distributed Systems"},
+        {"id": "31.4", "title": "Advanced Networking"},
+        {"id": "31.5", "title": "Advanced AI & Machine Learning"},
+        {"id": "31.6", "title": "Hardware & Low-Level Specializations"},
+        {"id": "31.7", "title": "Advanced Math for CS"},
+        {"id": "31.8", "title": "Cybersecurity Specialization"},
+        {"id": "31.9", "title": "Game Development"},
+        {"id": "31.10", "title": "Computer Graphics & Visual Computing"},
+        {"id": "31.11", "title": "Audio & Music Computing"},
+        {"id": "31.12", "title": "Robotics & Autonomous Systems"},
+        {"id": "31.13", "title": "Scientific & Engineering Computing"},
+        {"id": "31.14", "title": "Data Science & Analytics"},
+        {"id": "31.15", "title": "Mobile & Cross-Platform Development"},
+        {"id": "31.16", "title": "Specialized Languages Worth Learning"},
+        {"id": "31.17", "title": "Emerging & Frontier Fields"},
+        {"id": "31.18", "title": "Business & Industry Paths"},
+        {"id": "31.19", "title": "How to choose a specialization"},
+        {"id": "31.20", "title": "Lifelong learning resources"}
+      ]
+    }
+  ]
+}
