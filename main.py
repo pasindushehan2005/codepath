@@ -25,6 +25,8 @@ import sys
 from pathlib import Path
 
 import database as db
+
+
 import syllabus_loader as syl
 
 
