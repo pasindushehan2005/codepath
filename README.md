@@ -127,4 +127,4 @@ codepath/
 
 ## Author
 
-Built by **ZINUX** — self-taught developer and entrepreneur from Sri Lanka.
+Built by **ZINUX** — self-taught developer.
